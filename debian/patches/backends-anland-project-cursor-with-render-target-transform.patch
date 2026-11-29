@@ -1,0 +1,17 @@
+Description: Use the render target transform for cursor projection bounds
+ The software cursor projection used the logical output transform to size the
+ viewport even when the render target had an independent storage rotation.
+ Use the same transform for the projection matrix and for its bounds.
+Forwarded: not-needed
+
+--- a/src/scene/cursordelegate_opengl.cpp
++++ b/src/scene/cursordelegate_opengl.cpp
+@@ -64,7 +64,7 @@
+     mvp.scale(1, -1); // flip the y axis back
+     mvp *= renderTarget.transform().toMatrix();
+     mvp.scale(1, -1); // undo ortho() flipping the y axis
+-    mvp.ortho(QRectF(QPointF(0, 0), m_output->transform().map(renderTarget.size())));
++    mvp.ortho(QRectF(QPointF(0, 0), renderTarget.transform().map(renderTarget.size())));
+     mvp.translate(cursorRect.x(), cursorRect.y());
+ 
+     GLFramebuffer *fbo = renderTarget.framebuffer();

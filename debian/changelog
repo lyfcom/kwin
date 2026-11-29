@@ -1,3 +1,9 @@
+kwin (4:6.3.6-96+lyfcom3~prerotation2) unstable; urgency=medium
+
+  * Correct software cursor projection on pre-rotated targets.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Sun, 29 Nov 2026 09:51:19 +0800
+
 kwin (4:6.3.6-96+lyfcom3~prerotation1) unstable; urgency=medium
 
   * Support pre-rotated Android DMA-BUF render targets.
