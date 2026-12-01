@@ -1,3 +1,35 @@
+kwin (4:6.3.6-96+lyfcom3) unstable; urgency=medium
+
+  * Integrate relative pointer input, opt-in immediate compositing and pre-rotated render targets.
+  * Preserve render-target cursor projection and both CI invocation modes.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Tue, 01 Dec 2026 21:42:00 +0800
+
+kwin (4:6.3.6-96+lyfcom3~prerotation2) unstable; urgency=medium
+
+  * Correct software cursor projection on pre-rotated targets.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Sun, 29 Nov 2026 09:51:19 +0800
+
+kwin (4:6.3.6-96+lyfcom3~prerotation1) unstable; urgency=medium
+
+  * Support pre-rotated Android DMA-BUF render targets.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Sat, 28 Nov 2026 20:55:23 +0800
+
+kwin (4:6.3.6-96+lyfcom3~asap1) unstable; urgency=medium
+
+  * Add opt-in immediate compositing for Anland latency experiments.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Sat, 28 Nov 2026 20:30:00 +0800
+
+kwin (4:6.3.6-96+lyfcom2) unstable; urgency=medium
+
+  * Support relative motion from captured Anland mice.
+  * Release Anland keyboard keys when the consumer disconnects.
+
+ -- lyfcom <lyfcom@users.noreply.github.com>  Sun, 22 Nov 2026 00:10:44 +0800
+
 kwin (4:6.3.6-96+lyfcom1) unstable; urgency=medium
 
   * Apply each Anland pointer position once and preserve relative motion.
